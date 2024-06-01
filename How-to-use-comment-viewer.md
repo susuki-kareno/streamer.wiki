@@ -61,4 +61,4 @@
 # Trouble shooting
 1. Delete "C:\Users\(username)\AppData\Roming\hcg\setting.xml" file.
 2. Try reset of Comment Generator.
-3. Or Delete Comment Generator and restart from download.
+3. Or delete Comment Generator and restart from download.
