@@ -1,6 +1,6 @@
 # Softwares
 
-|Software|Filename|
+|Software|Archive filename|
 |:---|:---|
 |[Comment Generator](https://lib.kilinbox.net/comegene/index.cgi)|hcg_0_0_8b.zip|
 |[Comment Generator bis.](https://twinstraycat.kagome-kagome.com/commegene/commentgenerator_kai)|CommentGenerator改.zip|
@@ -26,22 +26,25 @@
 # Settings
 
 ## Comment Generator
-1. Run **Comment Generator**. ("hcg_setting_ex.exe" in "CommentGenerator0.0.8b" folder)
-2. Set the **"CommentGenerator0.0.8b"** folder. (push **"参照"** button of **"コメジェネの場所"** at **"基本設定"** tab)
-3. Set any font and size. (**"フォント"** and **"フォントサイズ"** at **"基本設定"** tab)
-4. Set **"余白"** is "0" and **"改行"** is "[4]". (**"詳細設定"** tab)
-5. Set **"文字の最大長"** is about 90% pixel of cambus width. (**"詳細設定"** tab)
+1. Run Comment Generator. (**"hcg_setting_ex.exe"** in **"CommentGenerator0.0.8b"** folder)
+2. Set the **"CommentGenerator0.0.8b"** folder. (push "参照" button of "コメジェネの場所" at "基本設定" tab)
+3. Set any font and size. ("フォント" and "フォントサイズ" at "基本設定" tab)
+4. Set "余白" is "0" and "改行" is "[4]". ("詳細設定" tab)
+5. Set "文字の最大長" is about 90% pixel of cambus width. ("詳細設定" tab)
 
 ## Edit "CommentGenerator.html"
-1. Open **"CommentGenerator.html"** by text editor. (in "CommentGenerator0.0.8b" folder)
+1. Open **"CommentGenerator.html"** by text editor. (in **"CommentGenerator0.0.8b"** folder)
 2. Set framerate(53 line) is "60" for moving smooth.
-3. Set cambus width and height(670 line).
+3. Set any cambus width and height(670 line).
 
 ## Multi Comment Viewer
-1. Run **Multi Comment Viewer**. ("MultiCommentViewer.exe" in "MultiCommentViewer_v0.6.32_stable" folder)
-2. Choose menu **"プラグイン">"コメジェネ連携"**.
-3. Confirm **"設定ファイルの場所"** is "C:\Users\(username)\AppData\Roaming\hcg\setting.xml".
-4. Check on **"HTML5コメジェネと連携"**.
+1. Run Multi Comment Viewer. (**"MultiCommentViewer.exe"** in **"MultiCommentViewer_v0.6.32_stable"** folder)
+2. Choose menu "プラグイン">"コメジェネ連携".
+3. Confirm "設定ファイルの場所" is **"C:\Users\(username)\AppData\Roaming\hcg\setting.xml"**.
+4. Check on "HTML5コメジェネと連携".
+5. Close the dialog.
+6. Push "追加" button and select stream service. (ex."YoutubeLive")
+7. Set your channnel or streaming URL and check on "保存".
 
 ## OBS Studio
 1. Add "Browser" to source, and show properties.
@@ -49,19 +52,13 @@
 3. Push "Reference" button and set "CommentGenerator.html" in "CommentGenerator0.0.8b" folder.
 4. Set "Width" and "Height" are same value of writen in "CommentGenerator.html".
 
-コメントを配信画面に表示する
-	1. OBSで配信を準備する。
-	2. マルチコメントビューアを起動する。
-	3. マルチコメントビューアで「接続を追加」ボタンを押す。
-	4. 「サイト」で配信するサイトを選ぶ。
-	5. 「URL放送ID等」に配信URLをコピー＆ペーストする。
-	6. 「接続」ボタンを押す。
-	7. OBSで配信を開始する。
+# Let's stream
+1. Run OBS Studio and prepare your streaming.
+2. Run Multi Comment Viewer.
+3. Push "接続" button of your channnel or streaming URL.
+4. Start your streaming on OBS Studio. 
 
-バグで正常に動かなくなった場合
-	1. "C:\Users\(ユーザー名前)\AppData\Roming\hcg\setting.xml"を削除する。
-	2. コメントジェネレーターの設定をやり直す。
-	3. それでも治らない場合、全て削除しダウンロードとインストールからやり直す。
-
-以上
-
+# Trouble shooting
+1. Delete "C:\Users\(username)\AppData\Roming\hcg\setting.xml" file.
+2. Try reset of Comment Generator.
+3. Or Delete Comment Generator and restart from download.
