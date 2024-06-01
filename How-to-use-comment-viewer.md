@@ -9,17 +9,17 @@
 # Install
 
 ## Comment Generator
-1. Download **"hcg_0_0_8b.zip"** file from [KILINBOX](https://lib.kilinbox.net/comegene/index.cgi).
+1. Download **"hcg_0_0_8b.zip"** file from "[KILINBOX](https://lib.kilinbox.net/comegene/index.cgi)".
 2. Unzip the file to make **"CommentGenerator0.0.8b"** folder.
 3. Move the folder to any place on your drive.
 
 ## Comment Generator Kai
-1. Download **"CommentGenerator改.zip"** file from [気分は野良猫](https://twinstraycat.kagome-kagome.com/commegene/commentgenerator_kai).
+1. Download **"CommentGenerator改.zip"** file from "[気分は野良猫](https://twinstraycat.kagome-kagome.com/commegene/commentgenerator_kai)".
 2. Unzip the file to make **"CommentGenerator改"** folder.
 3. Copy all files in **"CommentGenerator改"** folder to **"CommentGenerator0.0.8b"** folder and override.
 
 ## Multi Comment Viewer
-1. Download **"MultiCommentViewer_v0.6.32_stable.zip"** file from [コメビュとかツールとか](https://ryu-s.github.io/app/multicommentviewer).
+1. Download **"MultiCommentViewer_v0.6.32_stable.zip"** file from "[コメビュとかツールとか](https://ryu-s.github.io/app/multicommentviewer)".
 2. Unzip the file to make **"MultiCommentViewer_v0.6.32_stable"** folder.
 3. Move the folder to any place on your drive.
 
