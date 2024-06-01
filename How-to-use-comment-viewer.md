@@ -3,7 +3,7 @@
 |Software|Archive filename|
 |:---|:---|
 |[Comment Generator](https://lib.kilinbox.net/comegene/index.cgi)|hcg_0_0_8b.zip|
-|[Comment Generator bis.](https://twinstraycat.kagome-kagome.com/commegene/commentgenerator_kai)|CommentGenerator改.zip|
+|[Comment Generator Kai](https://twinstraycat.kagome-kagome.com/commegene/commentgenerator_kai)|CommentGenerator改.zip|
 |[Multi Comment Viewer](https://ryu-s.github.io/app/multicommentviewer)|MultiCommentViewer_v0.6.32_stable.zip|
 
 # Install
@@ -13,7 +13,7 @@
 2. Unzip the file to make **"CommentGenerator0.0.8b"** folder.
 3. Move the folder to any place on your drive.
 
-## Comment Generator bis.
+## Comment Generator Kai
 1. Download **"CommentGenerator改.zip"** file from [気分は野良猫](https://twinstraycat.kagome-kagome.com/commegene/commentgenerator_kai).
 2. Unzip the file to make **"CommentGenerator改"** folder.
 3. Copy all files in **"CommentGenerator改"** folder to **"CommentGenerator0.0.8b"** folder and override.
@@ -41,21 +41,21 @@
 1. Run Multi Comment Viewer. (**"MultiCommentViewer.exe"** in **"MultiCommentViewer_v0.6.32_stable"** folder)
 2. Choose menu "プラグイン">"コメジェネ連携".
 3. Confirm "設定ファイルの場所" is **"C:\Users\(username)\AppData\Roaming\hcg\setting.xml"**.
-4. Check on "HTML5コメジェネと連携".
+4. Checkbox on "HTML5コメジェネと連携".
 5. Close the dialog.
-6. Push "追加" button and select stream service. (ex."YoutubeLive")
-7. Set your channnel or streaming URL and check on "保存".
+6. Push "追加" button and select stream service (ex."YoutubeLive").
+7. Set your channel or streaming URL and check on "保存".
 
 ## OBS Studio
 1. Add "Browser" to source, and show properties.
-2. Check on "local file".
+2. Checkbox on "local file".
 3. Push "Reference" button and set "CommentGenerator.html" in "CommentGenerator0.0.8b" folder.
 4. Set "Width" and "Height" are same value of writen in "CommentGenerator.html".
 
 # Let's stream
 1. Run OBS Studio and prepare your streaming.
 2. Run Multi Comment Viewer.
-3. Push "接続" button of your channnel or streaming URL.
+3. Push "接続" button of your channel or streaming URL.
 4. Start your streaming on OBS Studio. 
 
 # Trouble shooting
