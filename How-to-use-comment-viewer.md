@@ -43,14 +43,11 @@
 3. Confirm **"設定ファイルの場所"** is "C:\Users\(username)\AppData\Roaming\hcg\setting.xml".
 4. Check on **"HTML5コメジェネと連携"**.
 
-## OBS
+## OBS Studio
 1. Add "Browser" to source, and show properties.
 2. Check on "local file".
-3. 
-	1. ソースに「ブラウザ」を追加し、プロパティ画面を表示する。
-	2. 「ローカルファイル」にチェックを入れる。
-	3. 参照で"CommentGenerator.html"ファイルを指定する。
-	4. 幅、高さを"CommentGenerator.html"で設定した数値(前述)に合わせて指定する。
+3. Push "Reference" button and set "CommentGenerator.html" in "CommentGenerator0.0.8b" folder.
+4. Set "Width" and "Height" are same value of writen in "CommentGenerator.html".
 
 コメントを配信画面に表示する
 	1. OBSで配信を準備する。
