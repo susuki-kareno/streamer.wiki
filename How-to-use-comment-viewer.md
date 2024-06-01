@@ -44,7 +44,7 @@
 4. Checkbox on "HTML5コメジェネと連携".
 5. Close the dialog.
 6. Push "追加" button and select stream service (ex."YoutubeLive").
-7. Set your channel or streaming URL and check on "保存".
+7. Set your channel or streaming URL and checkbox on "保存".
 
 ## OBS Studio
 1. Add "Browser" to source, and show properties.
