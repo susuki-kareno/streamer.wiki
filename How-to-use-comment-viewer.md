@@ -27,9 +27,8 @@
 
 ## Comment Generator
 1. Run **Comment Generator(hcg_setting_ex.exe)** in **"CommentGenerator0.0.8b"** folder.
-2. At **"基本設定"** tab, Push **"参照"** button of **"コメジェネの場所"** and set the **"CommentGenerator0.0.8b"** folder.
-3. At **"基本設定"** tab, Set any font and size of **"フォント"**, **"フォントサイズ"**.
+2. Set the **"CommentGenerator0.0.8b"** folder. (by push **"参照"** button of **"コメジェネの場所"** at **"基本設定"** tab)
+3. Set any font and size. (**"フォント"** and **"フォントサイズ"** at **"基本設定"** tab)
+4. Set **"余白"** is "0" and **"改行"** is "[4]". (at **"詳細設定"** tab)
+5. Set **"文字の最大長"** is about 90% of cambus width. (at **"詳細設定"** tab)
 
-	3. 「基本設定」タブの「フォント」、「フォントサイズ」を任意に設定する。
-	4. 「詳細設定」タブの「余白」を"0"、「改行」を"[4]"に設定する。
-	5. 「詳細設定」タブの「文字の最大長」を幅(後述)より10%程度少ない値に設定する。
