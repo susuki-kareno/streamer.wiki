@@ -45,6 +45,8 @@
 
 ## OBS
 1. Add "Browser" to source, and show properties.
+2. Check on "local file".
+3. 
 	1. ソースに「ブラウザ」を追加し、プロパティ画面を表示する。
 	2. 「ローカルファイル」にチェックを入れる。
 	3. 参照で"CommentGenerator.html"ファイルを指定する。
