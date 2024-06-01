@@ -48,7 +48,7 @@
 
 ## OBS Studio
 1. Add "Browser" to source, and show properties.
-2. Checkbox on "local file".
+2. Checkbox on "Local file".
 3. Push "Reference" button and set "CommentGenerator.html" in "CommentGenerator0.0.8b" folder.
 4. Set "Width" and "Height" are same value of writen in "CommentGenerator.html".
 
