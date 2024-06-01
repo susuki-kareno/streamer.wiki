@@ -26,9 +26,43 @@
 # Settings
 
 ## Comment Generator
-1. Run **Comment Generator(hcg_setting_ex.exe)** in **"CommentGenerator0.0.8b"** folder.
-2. Set the **"CommentGenerator0.0.8b"** folder. (by push **"参照"** button of **"コメジェネの場所"** at **"基本設定"** tab)
+1. Run **Comment Generator**. ("hcg_setting_ex.exe" in "CommentGenerator0.0.8b" folder)
+2. Set the **"CommentGenerator0.0.8b"** folder. (push **"参照"** button of **"コメジェネの場所"** at **"基本設定"** tab)
 3. Set any font and size. (**"フォント"** and **"フォントサイズ"** at **"基本設定"** tab)
-4. Set **"余白"** is "0" and **"改行"** is "[4]". (at **"詳細設定"** tab)
-5. Set **"文字の最大長"** is about 90% of cambus width. (at **"詳細設定"** tab)
+4. Set **"余白"** is "0" and **"改行"** is "[4]". (**"詳細設定"** tab)
+5. Set **"文字の最大長"** is about 90% pixel of cambus width. (**"詳細設定"** tab)
+
+## Edit "CommentGenerator.html"
+1. Open **"CommentGenerator.html"** by text editor. (in "CommentGenerator0.0.8b" folder)
+2. Set framerate(53 line) is "60" for moving smooth.
+3. Set cambus width and height(670 line).
+
+## Multi Comment Viewer
+1. Run **Multi Comment Viewer**. ("MultiCommentViewer.exe" in "MultiCommentViewer_v0.6.32_stable" folder)
+2. Choose menu **"プラグイン">"コメジェネ連携"**.
+3. Confirm **"設定ファイルの場所"** is "C:\Users\(username)\AppData\Roaming\hcg\setting.xml".
+4. Check on **"HTML5コメジェネと連携"**.
+
+## OBS
+1. Add "Browser" to source, and show properties.
+	1. ソースに「ブラウザ」を追加し、プロパティ画面を表示する。
+	2. 「ローカルファイル」にチェックを入れる。
+	3. 参照で"CommentGenerator.html"ファイルを指定する。
+	4. 幅、高さを"CommentGenerator.html"で設定した数値(前述)に合わせて指定する。
+
+コメントを配信画面に表示する
+	1. OBSで配信を準備する。
+	2. マルチコメントビューアを起動する。
+	3. マルチコメントビューアで「接続を追加」ボタンを押す。
+	4. 「サイト」で配信するサイトを選ぶ。
+	5. 「URL放送ID等」に配信URLをコピー＆ペーストする。
+	6. 「接続」ボタンを押す。
+	7. OBSで配信を開始する。
+
+バグで正常に動かなくなった場合
+	1. "C:\Users\(ユーザー名前)\AppData\Roming\hcg\setting.xml"を削除する。
+	2. コメントジェネレーターの設定をやり直す。
+	3. それでも治らない場合、全て削除しダウンロードとインストールからやり直す。
+
+以上
 
