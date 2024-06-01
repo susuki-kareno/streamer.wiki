@@ -18,7 +18,7 @@
 # Settings
 
 ## BouyomiChan
-1. Run Bouyomi-chan. (**"BouyomiChan.exe"** in **"BouyomiChan_0_1_11_0_Beta21"** folder)
+1. Run BouyomiChan. (**"BouyomiChan.exe"** in **"BouyomiChan_0_1_11_0_Beta21"** folder)
 2. Select any voice from "声質" list at "音声合成" tab.
 3. Adjust "音量", "速度", "音程" sliders level you like.
 
